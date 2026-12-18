@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carnet véhicules</title>
+<meta name="theme-color" content="#050403">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app" id="app">
+<nav class="side" id="side"></nav>
+<main id="main"></main>
+</div>
+<div class="tabbar" id="tabbar"></div>
+<button class="fab" id="fab" aria-label="Ajouter">+</button>
+<div class="dbg" id="dbg"></div><aside class="det" id="det" role="dialog" aria-modal="true"></aside>
+<div class="ov" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast"></div>
+<div class="vw" id="vw"><div class="vwbar"><span id="vwn"></span><button class="btn ghost" id="vwdel">Supprimer</button><button class="btn" id="vwx">Fermer</button></div><div class="vwc" id="vwc"></div></div>
+<div id="print"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="https://accounts.google.com/gsi/client" async onload="window.gisReady&&gisReady()"></script>
+</body></html>
